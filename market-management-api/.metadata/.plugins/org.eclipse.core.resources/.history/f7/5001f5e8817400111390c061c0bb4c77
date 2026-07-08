@@ -1,0 +1,18 @@
+package com.market.management.service;
+
+import com.market.management.common.BaseDTO;
+import com.market.management.dto.OrderDTO;
+import com.market.management.dto.OrderItemDTO;
+
+public interface OrderService {
+
+    /**
+     * Save / Update Order
+     *
+     * @param orderDTO
+     * @return
+     */
+    BaseDTO saveAndUpdate(OrderDTO orderDTO);
+
+ 
+}

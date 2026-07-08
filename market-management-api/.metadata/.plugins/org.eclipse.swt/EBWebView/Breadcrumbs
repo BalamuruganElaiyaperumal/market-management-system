@@ -1,0 +1,37 @@
+17:03:30 Microsoft.Shutdown.TabStripModel.CloseTabs_EdgeBeforeClosingAllTabs
+17:03:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl
+17:03:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_TabClosable
+17:03:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosingAll
+17:03:30 Microsoft.Shutdown.TabStripModel.CloseWebContentses
+17:03:30 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+17:03:30 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+17:03:30 Tab16 RenderProcessGone
+17:03:30 Microsoft.UnloadController.ClearUnloadState
+17:03:30 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+17:03:30 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+17:03:30 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+17:03:30 Browser16 Close Tab16 at 0
+17:03:30 Microsoft.UnloadController.ClearUnloadState
+17:03:30 Tab16 WebContentsDestroyed
+17:03:30 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+17:03:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+17:03:30 Microsoft.Shutdown.OnWindowClosing
+17:03:30 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+17:03:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+17:03:30 Microsoft.Shutdown.OnWindowClosing_MaybeClearBrowsingDataOnExit
+17:03:30 Microsoft.Shutdown.OnWindowClosing_ClearBrowsingDataOnExitNotInProgress
+17:03:30 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+17:03:30 Widget Closed: BrowserWidget
+17:03:30 Microsoft.UnloadController.TabStripEmpty
+17:03:30 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+17:03:30 Microsoft.Shutdown.OnWindowClosing
+17:03:30 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+17:03:30 Microsoft.Last_Browser_Removed
+17:03:31 Microsoft.Shutdown.ShutdownIfNoBrowsers
+17:03:31 Microsoft.Shutdown.SetTryingToQuit_Quitting
+17:03:31 Microsoft.Shutdown.NotifyAppTerminating
+17:03:31 Microsoft.Shutdown.OnAppExiting
+17:03:31 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura
+17:03:31 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura.NotificationUIManager_StartShutdown
+17:03:31 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura.CloseAllSecondaryWidgets
+17:03:32 Shutdown
